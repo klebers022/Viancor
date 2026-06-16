@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIANCOR Seguros | Corretora de Seguros em Embu-Guaçu</title>
+  <meta name="description" content="Proteja seu patrimônio, sua família e sua empresa com soluções completas em seguros. Solicite sua cotação com a VIANCOR Seguros." />
+  <meta name="keywords" content="seguros, corretora de seguros, VIANCOR, seguro auto, seguro residencial, seguro empresarial, seguro saúde, seguro vida, Embu-Guaçu, cotação de seguros" />
+  <meta name="author" content="VIANCOR Seguros" />
+  <meta property="og:title" content="VIANCOR Seguros | Corretora de Seguros em Embu-Guaçu" />
+  <meta property="og:description" content="Soluções completas em seguros para pessoas, empresas e patrimônios. Atendimento consultivo, transparente e personalizado." />
+  <meta property="og:image" content="assets/logo-viancor.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="header__logo">
+        <img src="assets/logo-viancor.png" alt="VIANCOR Corretora de Seguros" />
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav__link">Início</a>
+        <a href="#quem-somos" class="nav__link">Quem Somos</a>
+        <a href="#seguros" class="nav__link">Seguros</a>
+        <a href="#parceiros" class="nav__link">Parceiros</a>
+        <a href="#contato" class="nav__link">Contato</a>
+        <a href="#cotacao" class="btn btn--primary btn--sm nav__cta">Cotar seguro</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__shape hero__shape--one" aria-hidden="true"></div>
+    <div class="hero__shape hero__shape--two" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="eyebrow">Corretora de Seguros</span>
+        <h1 class="hero__title">Proteção inteligente para o que <span class="text-gold">realmente importa</span>.</h1>
+        <p class="hero__subtitle">Soluções completas em seguros para pessoas, empresas e patrimônios, com atendimento consultivo, transparente e personalizado.</p>
+        <div class="hero__actions">
+          <a href="#" class="btn btn--primary" data-whatsapp="Olá! Gostaria de solicitar uma cotação de seguro com a VIANCOR.">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.694 5.522l-.999 3.648 3.794-.869z"/></svg>
+            Cotar agora pelo WhatsApp
+          </a>
+          <a href="#seguros" class="btn btn--outline">Conhecer seguros</a>
+        </div>
+        <div class="hero__features" aria-label="Diferenciais da VIANCOR">
+          <div class="feature-pill">
+            <div class="feature-pill__icon">✓</div>
+            <div><strong>Atendimento</strong><span>consultivo</span></div>
+          </div>
+          <div class="feature-pill">
+            <div class="feature-pill__icon">✓</div>
+            <div><strong>Diversos</strong><span>ramos de seguro</span></div>
+          </div>
+          <div class="feature-pill">
+            <div class="feature-pill__icon">✓</div>
+            <div><strong>Parceiros</strong><span>renomados</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__media" aria-label="Família protegida pela VIANCOR Seguros">
+        <div class="hero__image-frame">
+          <img src="assets/hero-familia.webp" alt="Família sorrindo em casa, representando proteção e tranquilidade" class="hero__image" fetchpriority="high" />
+        </div>
+        <div class="hero__trust-card">
+          <strong>Atendimento personalizado</strong>
+          <span>Seguro ideal para cada momento</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COTAÇÃO -->
+  <section class="section section--alt" id="cotacao">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Cotação rápida</span>
+        <h2 class="section__title">Solicite sua cotação</h2>
+        <p class="section__subtitle">Preencha os campos abaixo e fale agora com nossa equipe pelo WhatsApp.</p>
+      </div>
+      <form class="form-card" id="cotacaoForm" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="nome">Nome completo *</label>
+            <input type="text" id="nome" name="nome" required maxlength="100" placeholder="Seu nome" />
+          </div>
+          <div class="form-field">
+            <label for="telefone">Telefone / WhatsApp *</label>
+            <input type="tel" id="telefone" name="telefone" required maxlength="16" placeholder="(11) 99999-9999" />
+          </div>
+          <div class="form-field">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" required maxlength="120" placeholder="seu@email.com" />
+          </div>
+          <div class="form-field">
+            <label for="tipo">Tipo de seguro desejado *</label>
+            <select id="tipo" name="tipo" required>
+              <option value="">Selecione</option>
+              <option>Automóvel</option>
+              <option>Residencial</option>
+              <option>Empresarial</option>
+              <option>Saúde/Vida</option>
+              <option>Transporte</option>
+              <option>Patrimonial</option>
+              <option>Garantia</option>
+              <option>Fiança Locatícia</option>
+              <option>Outros</option>
+            </select>
+          </div>
+          <div class="form-field form-field--full">
+            <label for="mensagem">Mensagem ou observação</label>
+            <textarea id="mensagem" name="mensagem" rows="4" maxlength="500" placeholder="Conte um pouco sobre o que você precisa..."></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary btn--lg">Enviar pelo WhatsApp</button>
+          <small class="form-note">Resposta em horário comercial. Seus dados não são armazenados.</small>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- QUEM SOMOS -->
+  <section class="section" id="quem-somos">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Sobre a empresa</span>
+        <h2 class="section__title">Quem somos</h2>
+        <p class="section__subtitle">A VIANCOR Seguros atua de forma consultiva, próxima e estratégica, oferecendo soluções completas em corretagem de seguros para clientes pessoa física e jurídica. Com experiência de mercado, transparência e forte relacionamento com seguradoras parceiras, buscamos sempre a melhor proteção para cada necessidade.</p>
+      </div>
+      <div class="cards-grid cards-grid--4">
+        <div class="card-mini"><div class="card-mini__icon">★</div><h3>Experiência</h3><p>Profissionais com expertise em todos os ramos de seguro.</p></div>
+        <div class="card-mini"><div class="card-mini__icon">◆</div><h3>Transparência</h3><p>Comunicação clara em todas as etapas da contratação.</p></div>
+        <div class="card-mini"><div class="card-mini__icon">⚡</div><h3>Agilidade</h3><p>Respostas rápidas e processos descomplicados.</p></div>
+        <div class="card-mini"><div class="card-mini__icon">♥</div><h3>Atendimento</h3><p>Tratamento personalizado para cada cliente.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSÃO VISÃO VALORES -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Nossos princípios</span>
+        <h2 class="section__title">Missão, Visão e Valores</h2>
+      </div>
+      <div class="cards-grid cards-grid--3">
+        <div class="card-large">
+          <div class="card-large__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Missão</h3>
+          <p>Ser referência em gestão de seguros e riscos, desenvolvendo as melhores soluções com transparência, qualidade e foco no cliente.</p>
+        </div>
+        <div class="card-large">
+          <div class="card-large__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Visão</h3>
+          <p>Proteger patrimônios, pessoas e empresas com competência, dedicação e tratamento individualizado.</p>
+        </div>
+        <div class="card-large">
+          <div class="card-large__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5l-8-3z"/></svg>
+          </div>
+          <h3>Valores</h3>
+          <p>Foco no cliente, profissionalismo, ética, transparência e criatividade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEGUROS -->
+  <section class="section" id="seguros">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Nossos produtos</span>
+        <h2 class="section__title">Seguros para cada fase, negócio e necessidade</h2>
+        <p class="section__subtitle">Conte com a VIANCOR para encontrar a melhor solução entre os principais ramos de seguro do mercado.</p>
+      </div>
+
+      <div class="category">
+        <h3 class="category__title">Pessoa Física</h3>
+        <div class="seguros-grid" id="seguros-pf"></div>
+      </div>
+      <div class="category">
+        <h3 class="category__title">Empresas e Patrimônio</h3>
+        <div class="seguros-grid" id="seguros-emp"></div>
+      </div>
+      <div class="category">
+        <h3 class="category__title">Riscos e Responsabilidade</h3>
+        <div class="seguros-grid" id="seguros-risk"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow eyebrow--light">Por que a VIANCOR</span>
+        <h2 class="section__title section__title--light">Por que escolher a VIANCOR?</h2>
+      </div>
+      <div class="cards-grid cards-grid--3">
+        <div class="diff-card"><span class="diff-card__num">01</span><h3>Atendimento consultivo</h3><p>Atendimento próximo e personalizado para cada cliente.</p></div>
+        <div class="diff-card"><span class="diff-card__num">02</span><h3>Análise completa de riscos</h3><p>Estudamos seu perfil para indicar a melhor proteção.</p></div>
+        <div class="diff-card"><span class="diff-card__num">03</span><h3>Agilidade</h3><p>Busca rápida pela melhor solução do mercado.</p></div>
+        <div class="diff-card"><span class="diff-card__num">04</span><h3>Grandes seguradoras</h3><p>Parceria com as principais seguradoras do Brasil.</p></div>
+        <div class="diff-card"><span class="diff-card__num">05</span><h3>Transparência total</h3><p>Comunicação clara em todas as etapas.</p></div>
+        <div class="diff-card"><span class="diff-card__num">06</span><h3>Suporte completo</h3><p>Antes, durante e depois da contratação.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARCEIROS -->
+  <section class="section" id="parceiros">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Quem confia em nós</span>
+        <h2 class="section__title">Parceiros de confiança</h2>
+        <p class="section__subtitle">Trabalhamos com seguradoras reconhecidas no mercado para oferecer as melhores opções aos nossos clientes.</p>
+      </div>
+      <div class="partners-grid">
+        <div class="partner-card"><img src="https://images.seeklogo.com/logo-png/30/1/porto-seguro-logo-png_seeklogo-300100.png" alt="Porto Seguro" loading="lazy" /></div>
+        <div class="partner-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0yTzeQ54-pq-fNH3EsI5eY4Hokwc0zLo-U7G5_03FK6iw5jpMxVirL8I&s=10" alt="Bradesco Seguros" loading="lazy" /></div>
+        <div class="partner-card"><img src="https://insurancecorp.com.br/pt/wp-content/uploads/2024/01/suhai-logo.png" alt="Suhai Seguradora" loading="lazy" /></div>
+        <div class="partner-card"><img src="https://images.seeklogo.com/logo-png/25/1/tokio-marine-seguradora-logo-png_seeklogo-253657.png" alt="Tokio Marine" loading="lazy" /></div>
+        <div class="partner-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqX2UiUMW-n8GhIdjpMqNuQSmYwsbFawyV5VMdJAnyWw&s" alt="Allianz Seguros" loading="lazy" /></div>
+        <div class="partner-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0YbIthqmorOYV5NxFMOOJrORm7cx_DkDqygkXd_bY8w&s=10" alt="SulAmérica Saúde" loading="lazy" /></div>
+      </div>
+      <p class="partners-note">Também trabalhamos com <strong>Mapfre Seguros</strong> e outras seguradoras do mercado.</p>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <div class="container cta-final__inner">
+      <h2>Pronto para proteger o que importa?</h2>
+      <p>Fale com a VIANCOR Seguros e receba uma cotação personalizada de acordo com sua necessidade.</p>
+      <div class="cta-final__actions">
+        <a href="#" class="btn btn--primary btn--lg" data-whatsapp="Olá! Gostaria de solicitar uma cotação personalizada com a VIANCOR.">Cotar pelo WhatsApp</a>
+        <a href="mailto:diretoria@viancor.com.br" class="btn btn--ghost btn--lg">Enviar e-mail</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section section--alt" id="contato">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Fale conosco</span>
+        <h2 class="section__title">Contato</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-card__icon">📞</div>
+          <h4>Telefone fixo</h4>
+          <a href="tel:+551146611044">(11) 4661-1044</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card__icon">💬</div>
+          <h4>WhatsApp</h4>
+          <a href="#" data-whatsapp="Olá! Gostaria de falar com a VIANCOR Seguros.">(11) 99730-2078</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card__icon">✉️</div>
+          <h4>E-mail</h4>
+          <a href="mailto:diretoria@viancor.com.br">diretoria@viancor.com.br</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card__icon">📷</div>
+          <h4>Instagram</h4>
+          <a href="https://instagram.com/viancorseguros" target="_blank" rel="noopener">@viancorseguros</a>
+        </div>
+        <div class="contact-card contact-card--wide">
+          <div class="contact-card__icon">📍</div>
+          <h4>Endereço</h4>
+          <p>Rua Boa Vista 480, Mini Shopping - Salas 12 e 13<br/>Centro – Embu-Guaçu - SP</p>
+        </div>
+      </div>
+      <div class="contact-actions">
+        <a href="#" data-whatsapp="Olá! Gostaria de falar com a VIANCOR Seguros." class="btn btn--primary">Chamar no WhatsApp</a>
+        <a href="mailto:diretoria@viancor.com.br" class="btn btn--outline">Enviar e-mail</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Rua+Boa+Vista+480+Embu-Guaçu+SP" target="_blank" rel="noopener" class="btn btn--outline">Ver no mapa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/logo-viancor.png" alt="VIANCOR Seguros" class="footer__logo" />
+        <p>Proteção inteligente, atendimento consultivo e parceria com as principais seguradoras do mercado.</p>
+      </div>
+      <div>
+        <h5>Links rápidos</h5>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#quem-somos">Quem somos</a></li>
+          <li><a href="#seguros">Seguros</a></li>
+          <li><a href="#parceiros">Parceiros</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contato</h5>
+        <ul>
+          <li>(11) 4661-1044</li>
+          <li>(11) 99730-2078</li>
+          <li>diretoria@viancor.com.br</li>
+          <li>@viancorseguros</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <span>© 2026 VIANCOR Seguros. Todos os direitos reservados.</span>
+      <span class="footer__credit">Desenvolvido por <strong>PX Web</strong></span>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="#" data-whatsapp="Olá! Gostaria de uma cotação." class="wa-float" aria-label="Falar no WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.694 5.522l-.999 3.648 3.794-.869zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
